@@ -1,0 +1,48 @@
+settings:
+  allow-overlapping-events: true
+  gui-title: "&8Server Events Control"
+  announcements:
+    start: "&a[Event] &e{event} &ahas started! &7{description}"
+    stop: "&c[Event] &e{event} &chas ended."
+
+events:
+  forbidden-fruit:
+    enabled: true
+    chance: 5.0
+    prevent-player-placed-leaves: true
+    description: "Leaves have a chance to drop Golden Apples."
+
+  trail-rush:
+    enabled: true
+    breeze-rods-multiplier: 2
+    vault-rewards-multiplier: 2
+    spawner-loot-multiplier: 2
+    description: "Breezes, Vaults, and Trial Spawners drop double rewards."
+
+  miner-favor:
+    enabled: true
+    multiplier: 2
+    track-placed-ores: true
+    description: "Natural ores grant double drops (anti-dupe protected)."
+
+  anonymous:
+    enabled: true
+    nametag: "?????"
+    blocked-commands:
+      - msg
+      - tell
+      - w
+      - r
+      - reply
+      - whisper
+      - minecraft:msg
+      - minecraft:tell
+      - minecraft:w
+      - pm
+      - dm
+    description: "Masks identities, nametags, and blocks private messages."
+
+  shopping-spree:
+    enabled: true
+    amplifier: 9 # 0-indexed: 9 = Hero of the Village X
+    description: "Grants Hero of the Village X while active."
