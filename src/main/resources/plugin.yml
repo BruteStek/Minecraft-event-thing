@@ -1,0 +1,17 @@
+name: ServerEvents
+version: 1.0.0
+main: com.serverevents.ServerEventsPlugin
+api-version: '26.2'
+description: Configurable server event manager with anti-exploit protections.
+
+commands:
+  events:
+    description: Manage ServerEvents
+    usage: /events [start|stop|list|reload]
+    permission: serverevents.admin
+    permission-message: <red>Only OP administrators can manage events.
+
+permissions:
+  serverevents.admin:
+    description: Full access to /events GUI and subcommands
+    default: op
